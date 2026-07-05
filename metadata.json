@@ -1,0 +1,6 @@
+{
+  "name": "Alam Tech",
+  "description": "Compare solved and unsolved problems between two Codeforces handles filtered by rating.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
